@@ -1,0 +1,22 @@
+main {
+    margin-inline: auto;
+    text-align: center;
+    margin-top: 40px;
+    max-width: 400px;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #FBFBFB;
+    box-shadow: 10px 10px 5px 8px rgba(0,0,0,1);
+    -webkit-box-shadow: 10px 10px 5px 8px rgba(0,0,0,1);
+    -moz-box-shadow: 10px 10px 5px 8px rgba(0,0,0,1);
+}
+
+.btn {
+    border-color: black;
+    background-color: #0e76a8;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
